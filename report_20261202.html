@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日热门股日报 · 2026-12-02</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#101828;--sub:#5b6478;--line:#e5e8ef;--bg:#f5f6fa;--accent:#2a5cff;--up:#d92d20;--dn:#079455;--warn:#b54708;--warnbg:#fffaeb}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px 64px}
+.hero{background:linear-gradient(135deg,#101828 0%,#1e3a8a 55%,#2a5cff 100%);color:#fff;padding:44px 20px 36px;margin-bottom:26px}
+.hero-in{max-width:1000px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+h1{font-size:30px;font-weight:700;letter-spacing:-.4px;margin:8px 0 6px}
+.sub{font-size:14px;opacity:.84}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:12px 14px}
+.kpi .k{font-size:12px;opacity:.72}.kpi .v{font-size:21px;font-weight:700;margin-top:2px}.kpi .d{font-size:11px;opacity:.66}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:20px}
+h2{font-size:19px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+h2:before{content:"";width:4px;height:19px;background:var(--accent);border-radius:2px}
+h3{font-size:15px;font-weight:700;margin:18px 0 8px}
+.lead{font-size:13px;color:var(--sub);margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:600;font-size:12px;color:var(--sub);padding:9px 10px;border-bottom:1px solid var(--line);background:#fafbfd;white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid #f1f3f7;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.nm{font-weight:600}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--sub)}
+.up{color:var(--up);font-weight:600}.dn{color:var(--dn);font-weight:600}.flat{color:var(--sub)}
+.rk{display:inline-block;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:6px;background:#eef1f7;color:var(--sub);font-size:11.5px;font-weight:700;margin-right:3px}
+.star{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:4px;background:#fff4e5;color:#b54708;border:1px solid #fddcab;margin-left:4px}
+.summary{background:linear-gradient(135deg,#f6f9ff,#eef4ff);border:1px solid #d5e2f8;border-radius:14px;padding:20px 24px;margin-bottom:20px}
+.summary b{color:#1e3a8a}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border:1px solid var(--line);border-radius:10px;padding:13px 15px;background:#fcfdff}
+.box .bt{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.04em;margin-bottom:6px}
+.rankcol{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rankcol ol{list-style:none;font-size:12.5px}
+.rankcol li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #eef1f6}
+.rankcol li:last-child{border-bottom:none}
+.rankcol .hit{color:#d92d20;font-weight:700}
+.stock{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px;background:#fff}
+.sh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.sname{font-size:17px;font-weight:700}
+.schg{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.stag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;background:#f1f4f9;color:var(--sub)}
+.srk{font-size:12px;color:var(--sub);margin-left:auto}
+.sstats{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px}
+.sstat{font-size:12px;color:var(--sub)}.sstat b{display:block;font-size:14.5px;color:var(--ink);font-variant-numeric:tabular-nums}
+.dim{display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13.5px;margin-bottom:8px}
+.dim .dk{font-size:12px;font-weight:700;color:#1e3a8a;background:#eef4ff;border-radius:5px;text-align:center;padding:2px 0;height:22px;line-height:18px}
+.dim .dv{color:#28303f}
+.riskline{background:var(--warnbg);border-left:3px solid #f79009;border-radius:0 6px 6px 0;padding:8px 12px;font-size:13px;color:#7a3d05;margin-top:4px}
+ul.plain{margin:6px 0 0 18px;font-size:13.5px}ul.plain li{margin-bottom:5px}
+.warnbox{background:#fffbf5;border:1px solid #fde3c4;border-radius:12px;padding:18px 22px}
+.warnbox li{margin-bottom:8px;font-size:13.5px}
+.disclaim{font-size:12.5px;color:var(--sub);background:#fafbfd;border:1px dashed var(--line);border-radius:10px;padding:14px 18px}
+footer{text-align:center;color:#94a3b8;font-size:12px;padding:8px 0 30px}
+@media(max-width:720px){.grid2,.rankcol{grid-template-columns:1fr}h1{font-size:22px}.dim{grid-template-columns:1fr}.dim .dk{text-align:left;padding:0 6px}}
+</style></head><body>
+<div class="hero"><div class="hero-in">
+<div class="kicker">DAILY HOT STOCK REPORT · THREE-BOARD INTERSECTION</div>
+<h1>每日热门股日报 · 2026-12-02</h1>
+<div class="sub">星期三 · 收盘后 · 同花顺 × 东方财富 × 淘股吧 三榜交叉 · 交集 9 只（三榜全上榜 5 只）</div>
+<div class="kpis">
+<div class="kpi"><div class="k">上证指数</div><div class="v">3,667.76</div><div class="d">+0.40%</div></div>
+<div class="kpi"><div class="k">两市成交</div><div class="v">1.82 万亿</div><div class="d">缩量 813 亿</div></div>
+<div class="kpi"><div class="k">涨停 / 跌停</div><div class="v">89 / 1</div><div class="d">3,803 涨 / 1,598 跌</div></div>
+<div class="kpi"><div class="k">交集股</div><div class="v">9 只</div><div class="d">5 只三榜全中</div></div>
+</div></div></div>
+<div class="wrap">
+<div class="summary">
+<b>一句话结论：</b>今天是<b>华为算力单主线、情绪加速日</b>——三大指数缩量小涨，但涨停 89 家、跌停仅 1 家，华为算力板块涨超 6%、东数西算 32 股涨停，连板梯队从 6 板一路排到 3 板、层次完整。三榜交集 9 只里 <b>8 只上涨、5 只涨停</b>，与昨日“人气榜即风险榜”完全反转。但要注意：封住的是少数，<b>华胜天成 95.99 亿天量、证通电子 52.04% 换手、中嘉博创炸板回落</b>，说明资金正从“普涨”切换到“只认最强”，明天开始进入<b>淘汰赛</b>阶段。
+</div>
+<section><h2>一、大盘背景</h2>
+<div class="lead">指数探底回升、全线收红，科创领涨；成交继续缩量，但涨停家数逆势回升——典型的“存量资金抱团单一主线”结构。</div>
+<table><thead><tr><th>指数</th><th class="num">收盘</th><th class="num">涨跌幅</th><th>盘面特征</th></tr></thead><tbody>
+<tr><td class="nm">上证指数</td><td class="num">3,667.76</td><td class="num"><span class="up">+0.40%</span></td><td>探底回升，全天振幅仅 0.91%，权重稳指数</td></tr>
+<tr><td class="nm">深证成指</td><td class="num">11,062.43</td><td class="num"><span class="up">+0.55%</span></td><td>收复 11000 点，元器件、通信设备贡献主要涨幅</td></tr>
+<tr><td class="nm">创业板指</td><td class="num">2,484.30</td><td class="num"><span class="up">+0.62%</span></td><td>尾盘拉升，成长风格重新占优</td></tr>
+<tr><td class="nm">科创50</td><td class="num">1,397.74</td><td class="num"><span class="up">+1.90%</span></td><td>算力芯片集体走强，领涨主要宽基</td></tr>
+<tr><td class="nm">科创综指</td><td class="num">1,580.02</td><td class="num"><span class="up">+2.14%</span></td><td>全场最强指数，硬科技含量最高</td></tr>
+</tbody></table>
+<div class="grid2" style="margin-top:16px">
+<div class="box"><div class="bt">市场宽度与情绪</div><ul class="plain"><li>上涨 <b>3,803</b> 只、下跌 <b>1,598</b> 只，全市场逾百股涨停或涨超 10%</li><li>涨停 <b>89</b> 家、跌停 <b>1</b> 家；连板股 <b>12</b> 只，晋级率 <b>28.57%</b></li><li>三连板及以上仅 <b>6</b> 只，高度集中在华为算力一条线</li><li>沪深成交 <b>18,200 亿元</b>（缩量 812.89 亿）；沪深北合计 <b>18,349 亿元</b></li></ul></div>
+<div class="box"><div class="bt">资金主线</div><ul class="plain"><li>东数西算/算力板块单日成交 <b>3,062 亿元</b>，121 股涨超 5%、32 股涨停</li><li>华为昇腾 +6.56%、MLOps +6.04%、华为盘古 +5.78%、华为欧拉 +5.75%</li><li>国产操作系统板块主力净流入 <b>35.04 亿元</b>，紫光股份 6.02 亿居首</li><li>汽车、煤炭、焦炭领跌，资金从低位防御回流高位科技</li></ul></div>
+</div>
+<h3>当日主线（走强）</h3><table><thead><tr><th>方向</th><th>表现</th><th>催化</th></tr></thead><tbody>
+<tr><td class="nm">华为算力 / 昇腾</td><td class="up" style="white-space:nowrap">+6.56%</td><td>DeepSeek 12 月 1 日开源 DeepInfer 昇腾生产级推理代码：98K Tokens 输入下 P50 首字时延 277ms、单流 138 Tokens/s，并承接 V4.1 Flash 真实流量。板块内 20 余股涨停</td></tr>
+<tr><td class="nm">东数西算 / 算力租赁</td><td class="up" style="white-space:nowrap">板块成交 3,062 亿</td><td>121 股涨超 5%、32 股涨停；汉鑫科技、创意信息、神州数码封板，算力租赁价格向高带宽训练集群倾斜</td></tr>
+<tr><td class="nm">CPO / PCB / 光通信</td><td class="up" style="white-space:nowrap">+3.72% / +3.53%</td><td>午后持续走高，光迅科技 4 连板、兴森科技 4 天 3 板、方正科技涨停；高端 PCB 排单已延至 2028 年</td></tr>
+<tr><td class="nm">软件服务 / 信创</td><td class="up" style="white-space:nowrap">+4.58%～5.75%</td><td>华为欧拉 +5.75%、鲲鹏 +5.41%、国产操作系统 +4.66%、MLOps +6.04%，润和软件、绿盟科技涨超 10%</td></tr>
+<tr><td class="nm">食品饮料（局部）</td><td class="up" style="white-space:nowrap">黑芝麻 3 连板</td><td>香飘飘 2 连板，低位消费补涨，属主线之外的情绪溢出方向</td></tr>
+</tbody></table>
+<h3>走弱方向</h3><table><thead><tr><th>方向</th><th>跌幅</th><th>说明</th></tr></thead><tbody>
+<tr><td class="nm">汽车 / 商用车 / 乘用车</td><td class="dn" style="white-space:nowrap">板块领跌</td><td>中国重汽、曙光股份、比亚迪纷纷下挫，前期强势方向资金撤离</td></tr>
+<tr><td class="nm">煤炭 / 焦炭加工</td><td class="dn" style="white-space:nowrap">跌幅靠前</td><td>煤炭概念 -0.41%，红利防御属性在风险偏好回升日被抛弃</td></tr>
+<tr><td class="nm">金属钴 / 稀土永磁</td><td class="dn" style="white-space:nowrap">-0.92% / -0.33%</td><td>昨日强势的小金属今日休整，稀土永磁 -0.33%、化肥 -0.34%、水泥 -0.40%</td></tr>
+<tr><td class="nm">高位补跌股</td><td class="dn" style="white-space:nowrap">批量跳水</td><td>冰山冷热 -5.15%、克来机电、汇洲智能等前期高位票继续退潮</td></tr>
+</tbody></table>
+</section>
+<section><h2>二、三榜热度对照（各取前 10）</h2>
+<div class="lead">红字为进入交集（三榜出现 ≥2 次）的标的。同花顺为小时热榜、东财为全市场人气榜、淘股吧为实时热搜（iPhone 端）。</div>
+<div class="rankcol">
+<div class="box"><div class="bt">同花顺热榜</div><ol>
+<li><span>1. <span class="hit">九阳股份</span></span><span class="dn">-1.51%</span></li>
+<li><span>2. <span class="hit">华胜天成</span></span><span class="up">+10.00%</span></li>
+<li><span>3. <span class="hit">常山北明</span></span><span class="up">+10.01%</span></li>
+<li><span>4. <span class="hit">拓维信息</span></span><span class="up">+10.00%</span></li>
+<li><span>5. <span class="hit">证通电子</span></span><span class="up">+10.01%</span></li>
+<li><span>6. <span>冰山冷热</span></span><span class="dn">-5.15%</span></li>
+<li><span>7. <span>东方海洋</span></span><span class="up">+10.12%</span></li>
+<li><span>8. <span class="hit">中京电子</span></span><span class="up">+8.07%</span></li>
+<li><span>9. <span class="hit">中嘉博创</span></span><span class="up">+2.66%</span></li>
+<li><span>10. <span class="hit">荣联科技</span></span><span class="up">+9.99%</span></li>
+</ol></div>
+<div class="box"><div class="bt">东方财富人气榜</div><ol>
+<li><span>1. <span class="hit">华胜天成</span></span><span class="flat">交集</span></li>
+<li><span>2. <span class="hit">常山北明</span></span><span class="flat">交集</span></li>
+<li><span>3. <span class="hit">拓维信息</span></span><span class="flat">交集</span></li>
+<li><span>4. <span class="hit">九阳股份</span></span><span class="flat">交集</span></li>
+<li><span>5. <span>四川长虹</span></span><span class="flat">—</span></li>
+<li><span>6. <span class="hit">证通电子</span></span><span class="flat">交集</span></li>
+<li><span>7. <span class="hit">润和软件</span></span><span class="flat">交集</span></li>
+<li><span>8. <span class="hit">中京电子</span></span><span class="flat">交集</span></li>
+<li><span>9. <span>光迅科技</span></span><span class="flat">—</span></li>
+<li><span>10. <span class="hit">荣联科技</span></span><span class="flat">交集</span></li>
+</ol></div>
+<div class="box"><div class="bt">淘股吧实时热搜</div><ol>
+<li><span>1. <span>黑芝麻</span></span><span class="flat">—</span></li>
+<li><span>2. <span class="hit">中京电子</span></span><span class="flat">交集</span></li>
+<li><span>3. <span class="hit">九阳股份</span></span><span class="flat">交集</span></li>
+<li><span>4. <span class="hit">华胜天成</span></span><span class="flat">交集</span></li>
+<li><span>5. <span class="hit">证通电子</span></span><span class="flat">交集</span></li>
+<li><span>6. <span>克来机电</span></span><span class="flat">—</span></li>
+<li><span>7. <span class="hit">润和软件</span></span><span class="flat">交集</span></li>
+<li><span>8. <span class="hit">荣联科技</span></span><span class="flat">交集</span></li>
+<li><span>9. <span class="hit">中嘉博创</span></span><span class="flat">交集</span></li>
+<li><span>10. <span>旋极信息</span></span><span class="flat">—</span></li>
+</ol></div>
+</div></section>
+<section><h2>三、交集股清单（9 只）</h2>
+<div class="lead">排序规则：三榜全上榜优先，其次按同花顺位次。位次“—”表示未进入该榜前 10。</div>
+<table><thead><tr><th>#</th><th>股票</th><th class="num">涨跌幅</th><th class="num">同花顺</th><th class="num">东财</th><th class="num">淘股吧</th><th class="num">换手率</th><th class="num">成交额</th><th class="num">市值(亿)</th><th class="num">PE(TTM)</th></tr></thead><tbody>
+<tr><td class="num">1</td><td><span class="nm">九阳股份</span><span class="star">三榜全中</span><br><span class="code">002242</span></td><td class="num"><span class="dn">-1.51%</span></td><td class="num">1</td><td class="num">4</td><td class="num">3</td><td class="num">12.92%</td><td class="num">39.72 亿</td><td class="num">314</td><td class="num">474.8</td></tr>
+<tr><td class="num">2</td><td><span class="nm">华胜天成</span><span class="star">三榜全中</span><br><span class="code">600410</span></td><td class="num"><span class="up">+10.00%</span></td><td class="num">2</td><td class="num">1</td><td class="num">4</td><td class="num">35.26%</td><td class="num">95.99 亿</td><td class="num">287</td><td class="num">亏损</td></tr>
+<tr><td class="num">3</td><td><span class="nm">证通电子</span><span class="star">三榜全中</span><br><span class="code">002197</span></td><td class="num"><span class="up">+10.01%</span></td><td class="num">5</td><td class="num">6</td><td class="num">5</td><td class="num">52.04%</td><td class="num">27.29 亿</td><td class="num">63</td><td class="num">亏损</td></tr>
+<tr><td class="num">4</td><td><span class="nm">荣联科技</span><span class="star">三榜全中</span><br><span class="code">002642</span></td><td class="num"><span class="up">+9.99%</span></td><td class="num">10</td><td class="num">10</td><td class="num">8</td><td class="num">4.74%</td><td class="num">3.59 亿</td><td class="num">76</td><td class="num">417.4</td></tr>
+<tr><td class="num">5</td><td><span class="nm">中京电子</span><span class="star">三榜全中</span><br><span class="code">002579</span></td><td class="num"><span class="up">+8.07%</span></td><td class="num">8</td><td class="num">8</td><td class="num">2</td><td class="num">30.88%</td><td class="num">38.97 亿</td><td class="num">148</td><td class="num">亏损</td></tr>
+<tr><td class="num">6</td><td><span class="nm">常山北明</span><br><span class="code">000158</span></td><td class="num"><span class="up">+10.01%</span></td><td class="num">3</td><td class="num">2</td><td class="num">—</td><td class="num">1.86%</td><td class="num">6.02 亿</td><td class="num">325</td><td class="num">954.2</td></tr>
+<tr><td class="num">7</td><td><span class="nm">拓维信息</span><br><span class="code">002261</span></td><td class="num"><span class="up">+10.00%</span></td><td class="num">4</td><td class="num">3</td><td class="num">—</td><td class="num">26.52%</td><td class="num">90.12 亿</td><td class="num">387</td><td class="num">665.1</td></tr>
+<tr><td class="num">8</td><td><span class="nm">中嘉博创</span><br><span class="code">000889</span></td><td class="num"><span class="up">+2.66%</span></td><td class="num">9</td><td class="num">—</td><td class="num">9</td><td class="num">40.29%</td><td class="num">18.11 亿</td><td class="num">47</td><td class="num">37.1</td></tr>
+<tr><td class="num">9</td><td><span class="nm">润和软件</span><br><span class="code">300339</span></td><td class="num"><span class="up">+10.70%</span></td><td class="num">—</td><td class="num">7</td><td class="num">7</td><td class="num">20.61%</td><td class="num">68.40 亿</td><td class="num">350</td><td class="num">367.3</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:var(--sub);margin-top:10px">注：涨跌幅为 12 月 2 日收盘数据；换手率、成交额、市值、PE 取自腾讯行情接口；亏损公司 PE 标注为“亏损”。</p>
+</section>
+<section><h2>四、逐股拆解（4 维度）</h2>
+<div class="lead">每只固定四问：为何被关注 / 基本面 / 消息面 / 风险。所有数字来自三季报、公告与当日行情，未做推测。</div>
+<div class="stock"><div class="sh">
+<span class="sname">九阳股份</span><span class="code">002242</span>
+<span class="schg dn">-1.51%</span><span class="stag">妖股断板次日</span>
+<span class="srk">同花顺 1 · 东财 4 · 淘股吧 3 ｜ 三榜全中</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>41.10 元</b></div>
+<div class="sstat">换手<b>12.92%</b></div>
+<div class="sstat">成交额<b>39.72 亿</b></div>
+<div class="sstat">PE(TTM)<b>474.8 倍</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">近 60 个交易日涨近 4 倍的全场第一人气股。12 月 1 日一字跌停后，今日跌幅收窄至 1.51%，仍稳居同花顺热榜第 1、淘股吧第 3，是全场情绪的温度计。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 50.52 亿元（-9.55%）、归母净利 7,198.95 万元（-41.75%）；Q3 单季营收 15.63 亿元（-2.21%）、归母净利仅 21.63 万元（-74.69%），几乎不赚钱。外销 ODM 对 SharkNinja 上半年销售 2.07 亿元，较上年同期 3.56 亿元下滑 41.8%。控股股东 10 月 26 日减持 1,447.26 万股（占总股本 1.90%），均价 21.36 元、套现约 3.09 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">11 月 24 日标普道琼斯宣布 SharkNinja 于 12 月 2 日纳入标普 500，其市值 333.9 亿美元（约 2,239.8 亿元），为九阳的 6 倍有余，资金由此炒作“资产注入”想象。公司自 9 月 30 日以来已发 6 份异动公告，逐条否认与华为合作、否认重大资产重组，并承诺 3 个月内不筹划；12 月 2 日起被交易所列入重点监控名单。今日换手 12.92%、成交 39.72 亿元。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>PE 474.8 倍，而家电行业均值约 18 倍；Q3 单季净利 21.63 万元，业绩与股价彻底背离；60 日 +385% 的获利盘、控股股东已套现 3.09 亿元、重点监控期流动性收缩，三重压力叠加，任何反抽都是出货窗口。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">华胜天成</span><span class="code">600410</span>
+<span class="schg up">+10.00%</span><span class="stag">4 天 3 板 · 反包</span>
+<span class="srk">同花顺 2 · 东财 1 · 淘股吧 4 ｜ 三榜全中</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>26.18 元</b></div>
+<div class="sstat">换手<b>35.26%</b></div>
+<div class="sstat">成交额<b>95.99 亿</b></div>
+<div class="sstat">主力<b>净流出 2.29 亿</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">今日反包涨停、4 天 3 板，单日成交 95.99 亿元为全市场人气股之最，换手 35.26%。东财人气榜第 1，是三榜里资金吞吐量最大、分歧最剧烈的一只。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 38.33 亿元（+20.83%），其中本报告期营收同比 +46.36%，公司归因于算力建设、算力服务及 AI 智能体行业应用大幅增长；Q3 单季扣非 7,838 万元（+56.65%）转正，前三季经营活动现金流净流入 4.31 亿元。但前三季归母仍亏损 2.59 亿元，PE(TTM) 为负。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 1 日 DeepSeek 正式开源 DeepInfer 在华为昇腾平台的生产级推理代码，华为算力板块今日 +6.56%，公司作为昇腾/鲲鹏生态的算力平台服务商被封上涨停。同日公司发布股票交易风险提示公告，明确“向华为直接采购智算服务器不足 1,000 万元、向华为供货不足 100 万元”，相关业务对业绩不构成重大影响。12 月 2 日龙虎榜：沪股通买入 2.01 亿元、高盛（中国）买入 1.12 亿元，摩根大通买入 0.98 亿元。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>东财口径主力净流出 2.29 亿元，95.99 亿元天量 + 35.26% 换手是典型高位派发结构；公司公告亲手拆掉“华为算力”估值支点；前三季仍亏 2.59 亿元、PE 为负，一旦接力资金断档，回撤空间远大于上涨空间。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">证通电子</span><span class="code">002197</span>
+<span class="schg up">+10.01%</span><span class="stag">6 连板 · 全场最高标</span>
+<span class="srk">同花顺 5 · 东财 6 · 淘股吧 5 ｜ 三榜全中</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>10.33 元</b></div>
+<div class="sstat">换手<b>52.04%</b></div>
+<div class="sstat">成交额<b>27.29 亿</b></div>
+<div class="sstat">主力<b>净流出 4.90 亿</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">今日晋级 6 连板，是全场连板高度最高的一只；换手率 52.04% 位列全市场第三（前两名傲拓科技 81.17%、真视通 60.39%），筹码一日换手过半，是这轮华为算力情绪的高度标杆。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 8.05 亿元（+18.45%）、归母净利 808.36 万元（+112.26%）、扣非 2,265.67 万元（+133.46%）；Q3 单季营收 2.87 亿元（+18.57%）、归母 236.41 万元。但 2025 年全年归母亏损 3.79 亿元。IDC 及云计算占收入 67.36%、金融科技占 23.70%；有息债务 29.22 亿元（短期 11.80 亿元），资产负债率 66.72%。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 1 日、12 月 2 日连续两份异动公告明确：“截至公告披露日，公司未与华为就昇腾（Ascend）、欧拉（openEuler）业务领域开展合作”；算力业务收入占主营比例较小、未单独核算，不会对当期业绩产生重大影响。行业端，英国《金融时报》11 月 26 日报道英伟达要求制造伙伴停止向四个东南亚国家运送服务器；马斯克称谷歌拟向 SpaceX 租用更多 AI 算力，算力租赁价格分化加剧。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>主力净流出 4.90 亿元，52.04% 换手意味着筹码已被彻底换手一轮；6 连板后监管关注度最高，公告已两次否认华为合作；PE(TTM) -20.84 倍、算力业务无收入支撑；资产负债率 66.72%、有息债务 29.22 亿元，题材退潮时跌幅会被杠杆放大。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">荣联科技</span><span class="code">002642</span>
+<span class="schg up">+9.99%</span><span class="stag">9 天 6 板 · 一字板</span>
+<span class="srk">同花顺 10 · 东财 10 · 淘股吧 8 ｜ 三榜全中</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>11.45 元</b></div>
+<div class="sstat">换手<b>4.74%</b></div>
+<div class="sstat">成交额<b>3.59 亿</b></div>
+<div class="sstat">封单<b>27.9 万手</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">9 个交易日 6 个涨停、累计涨幅 73.48%，今日开盘即一字涨停、封单 27.9 万手，换手仅 4.74%，是三榜交集里筹码锁得最死的一只。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 11.5 亿元（+8.93%）、归母净利 453.74 万元（-29.15%）；Q3 单季营收 4.59 亿元（+19.64%）、归母亏损 79.49 万元。11 月 20 日公告收到 A 客户《成交通知函》，确定为 2026 年存储设备集采项目 01 包、04 包中选供应商，预计成交总金额 8.49 亿元（含税），尚未签署正式合同——这是本轮上涨最硬的订单依据。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 1 日官微披露，公司承建的全国海关信息中心智能算力平台项目入选《2026 全国数字经济应用场景优秀案例》，覆盖 AI 算力集群、高速存储、智能算力调度全链路。资金面，12 月 2 日主力净流入 2.07 亿元，近 10 个交易日累计净流入 18.08 亿元。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>8.49 亿元订单仅为“成交通知函”、正式合同未签，存在落空可能；PE(TTM) 417 倍对应 453.74 万元净利，估值与盈利严重脱节；一字板没有价格发现，开板即天地板风险；成交仅 3.59 亿元，流动性远弱于其他高标。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">中京电子</span><span class="code">002579</span>
+<span class="schg up">+8.07%</span><span class="stag">PCB/CPO 弹性分支</span>
+<span class="srk">同花顺 8 · 东财 8 · 淘股吧 2 ｜ 三榜全中</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>22.37 元</b></div>
+<div class="sstat">换手<b>30.88%</b></div>
+<div class="sstat">成交额<b>38.97 亿</b></div>
+<div class="sstat">主力<b>净流入 1.44 亿</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">PCB/CPO 方向人气最高的票，淘股吧实时热搜第 2。今日盘中最高 22.37 元、距涨停价 22.77 元仅一步，换手 30.88%，是算力硬件里弹性最大的分支。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 24.45 亿元（+1.83%），归母净利 -1.174 亿元（-558.47%），毛利率 12.38%、净利率 -5.29%，资产负债率 60.75%，Q3 单季继续亏损。收入结构以刚性板（含 HDI）为主、FPC 及模组为辅。行业端高端 PCB 排单已延至 2028 年，覆铜板涨价向下传导。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 2 日主力净流入 1.44 亿元，DDE 大单买入 11.63 亿元、特大单买入 5.85 亿元；CPO 板块 +3.72%、元件板块 +3.53%。但 12 月 1 日龙虎榜为净卖出 2.42 亿元（买入 4.83 亿元、卖出 7.26 亿元）。融资余额占流通市值 3.89%，高于近一年 80% 分位；股东户数 13.99 万户，较 6 月末减少 20.39%，筹码在集中。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>前三季亏损 1.174 亿元、同比 -558.47%，PE 为负，基本面完全无法解释 22.37 元股价；融资余额处近一年 80% 分位以上，杠杆筹码不稳；12 月 1 日龙虎榜已净卖 2.42 亿元，30.88% 换手后极易转为连续阴跌。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">常山北明</span><span class="code">000158</span>
+<span class="schg up">+10.01%</span><span class="stag">5 连板 · 一字板</span>
+<span class="srk">同花顺 3 · 东财 2 · 淘股吧 —</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>20.33 元</b></div>
+<div class="sstat">换手<b>1.86%</b></div>
+<div class="sstat">成交额<b>6.02 亿</b></div>
+<div class="sstat">PE(TTM)<b>954.2 倍</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">华为链最强一字板，今日晋级 5 连板，换手仅 1.86%、振幅 0，封单巨大。同花顺第 3、东财第 2，是华为算力梯队的核心龙头之一。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 53.07 亿元（+3.57%），归母净利 -1.55 亿元、扣非 -1.67 亿元，经营活动现金流 -17.55 亿元，资产负债率 65.85%。子公司北明软件是华为多产品钻石级经销商、华为云核心级解决方案提供商，双方累计形成百余项联合解决方案；常山云数据中心已对外提供大模型算力服务。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 1 日 DeepSeek 开源昇腾生产级推理代码，华为算力板块 +6.56%、华为鲲鹏 +5.41%，公司作为鲲鹏/昇腾生态共建方直接受益。8 月 21 日互动易披露，常山云数据中心成为石家庄市首家“词元工厂”。今日 5 连板，为全场次高标。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>PE 954 倍为全场最贵，连续亏损、经营现金流 -17.55 亿元；1.86% 换手的一字板没有真实价格发现，开板即面对巨额获利盘；华为链一旦退潮，补跌速度会快于上涨速度。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">拓维信息</span><span class="code">002261</span>
+<span class="schg up">+10.00%</span><span class="stag">5 连板 · 有报表</span>
+<span class="srk">同花顺 4 · 东财 3 · 淘股吧 —</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>30.70 元</b></div>
+<div class="sstat">换手<b>26.52%</b></div>
+<div class="sstat">成交额<b>90.12 亿</b></div>
+<div class="sstat">PE(TTM)<b>665.1 倍</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">昇腾整机第一梯队，今日晋级 5 连板，换手 26.52%、成交 90.12 亿元，是华为算力链里少数“有真实收入”的标的，机构与游资同时参与。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 24.22 亿元（+16.53%）、归母净利 0.99 亿元（-5.25%），但扣非仅 0.11 亿元；Q3 单季营收 11.10 亿元（+43.84%）；合同负债 5.71 亿元、较年初 +83.7%，存货 7.94 亿元、+28.97%。“兆瀚”系列 AI 服务器以鲲鹏处理器与昇腾 AI 处理器为底座。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 1 日发布股票交易异常波动公告：连续 3 个交易日收盘价涨幅偏离值累计达 22.51%，经核实不存在应披露而未披露的重大事项，公司基本面未发生重大变化。行业端，DeepSeek 开源昇腾推理代码、英伟达联合台积电/富士康在美投建最高 5,000 亿美元 AI 基础设施，国产算力需求再扩容。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>扣非 0.11 亿元对应 387 亿元市值，PE 665 倍，估值已把未来两年订单提前计入；5 连板 + 90.12 亿元成交，浮筹极重；公司公告已确认无未披露事项，纯情绪定价，开板承接不足即快速回落。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">中嘉博创</span><span class="code">000889</span>
+<span class="schg up">+2.66%</span><span class="stag">5 天 4 板后炸板</span>
+<span class="srk">同花顺 9 · 淘股吧 9</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>5.02 元</b></div>
+<div class="sstat">换手<b>40.29%</b></div>
+<div class="sstat">成交额<b>18.11 亿</b></div>
+<div class="sstat">振幅<b>9.82%</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">5 天 4 板的高位股，今日早盘再度冲上涨停 5.38 元，尾盘回落收 5.02 元、仅涨 2.66%，换手 40.29%，是今天最典型的“炸板”样本。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 10.79 亿元（-9.0%）、归母净利 1.24 亿元（+522.5%），但利润几乎全部来自一笔 8.13 亿元仲裁债权确认的营业外收入；Q3 单季营收 3.47 亿元（-15.4%）、归母亏损 139 万元。收入结构 97.5% 来自通信网络维护、2.4% 来自短信传输，算力业务没有对应收入。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 2 日随华为算力板块冲高，盘中触及涨停后回落。股东层面，控股股东孝昌鹰溪谷持股 22.61%，其中 6.30% 已质押；因 500 万元借款本金及约 222.8 万元利息，鹰溪谷与一致行动人收到法院执行通知书，所持部分股份存在被司法处置风险（公告称处置尚未启动）。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>“算力租赁”标签与 97.5% 的收入无关，概念不改变利润线；扣非亏损、Q3 单季亏 139 万元；PE(TTM) 36.10 倍处 750 个交易日 100% 分位、市销率 3.08 倍处 99.2% 分位；控股股东质押且被法院执行；40.29% 换手炸板，次日低开概率高。</div>
+</div>
+<div class="stock"><div class="sh">
+<span class="sname">润和软件</span><span class="code">300339</span>
+<span class="schg up">+10.70%</span><span class="stag">冲高回落 · 振幅 17%</span>
+<span class="srk">东财 7 · 淘股吧 7</span></div>
+<div class="sstats">
+<div class="sstat">收盘<b>43.96 元</b></div>
+<div class="sstat">换手<b>20.61%</b></div>
+<div class="sstat">成交额<b>68.40 亿</b></div>
+<div class="sstat">振幅<b>17.00%</b></div>
+</div>
+<div class="dim"><div class="dk">为何关注</div><div class="dv">华为昇腾/鸿蒙生态的核心软件商。今日盘中最高 46.65 元、距涨停价 47.65 元一步之遥，尾盘回落收 43.96 元（+10.70%），振幅 17%，5 日累计上涨 57.90%。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">前三季营收 28.61 亿元（+5.24%）、归母净利 7,691.16 万元（-2.11%）、扣非 4,082.71 万元（-34.31%）；Q3 单季营收 9.83 亿元、归母亏损 574.79 万元（-130.65%）。收入结构：金融科技 46.16%、智能物联 40.84%、智慧能源信息化 12.30%，软件业务占比 99.31%。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">12 月 2 日华为昇腾板块 +6.56%、华为鸿蒙 +3.55%、MLOps 概念 +6.04%（润和涨幅居前）、国产操作系统 +4.66%。公司在 11 月 30 日三季报中主动提示：当前滚动市盈率 347.86 倍，显著高于行业均值 55.96 倍，存在估值偏高风险。</div></div>
+<div class="riskline"><b>⚠️ 风险：</b>PE(TTM) 367 倍 vs 行业 56 倍，公司自己已发估值风险提示；Q3 单季由盈转亏 574.79 万元、扣非同比 -34.31%；17% 振幅 + 68.40 亿元成交说明高位分歧巨大，冲高回落形态对次日不利。</div>
+</div>
+</section>
+<section><h2>五、连板梯队与情绪结构</h2>
+<table><thead><tr><th>高度</th><th>个股</th><th>方向</th><th>备注</th></tr></thead><tbody>
+<tr><td class="nm">6 连板</td><td class="nm">证通电子 002197</td><td>算力租赁 / IDC</td><td>全场最高标，换手 52.04%，成交 27.29 亿元</td></tr>
+<tr><td class="nm">5 连板</td><td class="nm">常山北明 000158</td><td>华为鲲鹏 / 昇腾</td><td>一字板，换手 1.86%，封单巨大</td></tr>
+<tr><td class="nm">5 连板</td><td class="nm">拓维信息 002261</td><td>华为昇腾整机</td><td>换手 26.52%，成交 90.12 亿元</td></tr>
+<tr><td class="nm">9 天 6 板</td><td class="nm">荣联科技 002642</td><td>算力服务 / 存储</td><td>一字板，封单 27.9 万手，成交仅 3.59 亿元</td></tr>
+<tr><td class="nm">4 天 3 板</td><td class="nm">华胜天成 600410</td><td>算力平台 / 昇腾</td><td>反包涨停，成交 95.99 亿元为全场之最</td></tr>
+<tr><td class="nm">4 天 3 板</td><td class="nm">恒为科技 / 深圳华强</td><td>算力硬件</td><td>同步反包，属第二梯队</td></tr>
+<tr><td class="nm">4 连板</td><td class="nm">光迅科技 002281</td><td>光模块 / CPO</td><td>CPO 方向仅存高度，成交 42.19 亿元</td></tr>
+<tr><td class="nm">9 天 5 板</td><td class="nm">骏亚科技 603386</td><td>PCB</td><td>PCB 涨价链高度股</td></tr>
+<tr><td class="nm">5 天 4 板（炸板）</td><td class="nm">中嘉博创 000889</td><td>通信运维 / 算力概念</td><td>盘中涨停回落，换手 40.29%</td></tr>
+<tr><td class="nm">3 连板</td><td class="nm">黑芝麻 000716</td><td>食品饮料</td><td>主线之外的情绪溢出方向</td></tr>
+</tbody></table>
+<p style="font-size:13px;margin-top:12px">结构对比：昨日（12-01）涨停 <b>72</b> 家、跌停 <b>18</b> 家、最高标 5 板；今日涨停回升至 <b>89</b> 家、跌停仅 <b>1</b> 家、最高标抬升至 <b>6</b> 板，连板股 12 只、晋级率 28.57%。高度、宽度同步扩张，但成交额继续缩量 812.89 亿元——<b>量能没有跟上，是这轮加速最大的隐患</b>。</p>
+</section>
+<section><h2>六、综合判断</h2>
+<h3>主线持续性</h3>
+<p style="font-size:13.8px">华为算力是唯一主线，且这次有<b>可验证的产业事件</b>而非纯情绪：DeepSeek 12 月 1 日开源 DeepInfer 在昇腾平台的生产级推理代码，在平均 98K Tokens 输入下 P50 首字时延 277ms、单流输出 138 Tokens/s，并已在生产环境承接 V4.1 Flash 的大规模用户流量——这意味着国产算力从“能用”走到“可商用”，是估值体系从主题走向产业的分水岭。叠加英伟达联合台积电、富士康在美投建最高 5,000 亿美元 AI 基础设施、1—10 月电子行业利润同比 +1.0 倍，产业景气度有数据背书。因此主线的<b>中期持续性</b>优于 11 月的稀土、MLCC 等涨价题材；但<b>短期节奏</b>上，今日东数西算 32 股涨停、板块成交 3,062 亿元，已属单日情绪高点，明日起必然分化。</p>
+<h3>情绪周期</h3>
+<p style="font-size:13.8px">昨日是退潮日（涨停 72、跌停 18、最高标 5 板），今日直接反转为加速日（涨停 89、跌停 1、最高标 6 板），连板股晋级率 28.57%、连板总数 12 只。这种“一日退潮、次日反包”的走势，说明市场处在<b>存量资金高度抱团的亢奋中段</b>，而非增量入场的健康普涨——成交额连续两日缩量（今日再缩 812.89 亿元）就是证据。按经验，这种结构通常还能维持 1—2 个交易日的惯性，随后以“最高标断板 + 连板股批量炸板”的方式结束。关键观察点不是指数，而是<b>证通电子第 7 板能否封住</b>。</p>
+<h3>追高风险</h3>
+<p style="font-size:13.8px">交集 9 只中 5 只涨停，但风险分布极不均匀：<b>常山北明（换手 1.86%）、荣联科技（4.74%）</b>是一字板，没有价格发现，开板即天地板；<b>证通电子（52.04%）、中嘉博创（40.29%）、华胜天成（35.26%）</b>是超高换手，筹码一日换手三分之一到一半，明日方向完全取决于接力资金；<b>中京电子（30.88%）、润和软件（20.61%）</b>则是冲高回落，上影线已经画出。真正“低风险”的标的几乎不存在。<b>九阳股份</b>昨天一字跌停、今天仅跌 1.51%，提醒所有人：人气榜第一不等于安全，只等于流动性最好、出货最容易。</p>
+<h3>明日验证点</h3>
+<ul class="plain"><li>① 证通电子能否 7 连板：封住则情绪延续，炸板则全链退潮；</li><li>② 常山北明、荣联科技是否开板：一字板开板首日的承接力，决定第二波有没有；</li><li>③ 成交额能否重回 1.9 万亿以上：连续缩量下的加速不可持续；</li><li>④ 中嘉博创、中京电子能否收复今日上影线：炸板股次日修复与否，是短线赚钱效应的直接指标。</li></ul>
+</section>
+<section><h2>七、风险提示</h2><div class="warnbox"><ol class="plain">
+<li><b>连板股风险公告密集</b>：证通电子 12 月 1 日、12 月 2 日连发两份异动公告，两次明确“未与华为就昇腾、欧拉开展合作”，并称算力收入占比小、未单独核算；华胜天成 12 月 1 日风险提示自认向华为采购不足 1,000 万元、供货不足 100 万元；拓维信息 12 月 1 日公告确认 3 日涨幅偏离 22.51%、基本面未变。</li>
+<li><b>高位回调风险</b>：常山北明 PE 954 倍、拓维信息 665 倍、九阳股份 475 倍、荣联科技 417 倍、润和软件 367 倍，全部处于历史估值极值；证通电子 6 连板累计涨幅 77.19%、华胜天成 20 日涨 125.30%，一旦断板回撤速度极快。</li>
+<li><b>业绩与股价背离</b>：中京电子前三季亏损 1.174 亿元（-558.47%）、常山北明亏损 1.55 亿元、华胜天成亏损 2.59 亿元、润和软件 Q3 单季转亏 574.79 万元、中嘉博创 Q3 单季亏 139 万元；上涨几乎全部由题材与资金驱动。</li>
+<li><b>题材兑现风险</b>：荣联科技 8.49 亿元集采仅为“成交通知函”、正式合同未签；中嘉博创 97.5% 收入来自通信网络维护、算力无收入；证通电子算力业务“未单独核算”；华胜天成华为相关收入不足百万元。概念与报表之间存在巨大缺口。</li>
+<li><b>杠杆与筹码风险</b>：中京电子融资余额占流通市值 3.89%、高于近一年 80% 分位；证通电子单日换手 52.04%、成交 27.29 亿元，主力净流出 4.90 亿元；华胜天成成交 95.99 亿元、主力净流出 2.29 亿元。高换手 + 主力净流出，是派发而非吸筹的典型特征。</li>
+<li><b>流动性与监管风险</b>：九阳股份 12 月 2 日起列入重点监控；一字板（常山北明换手 1.86%、荣联科技 4.74%）在退潮时会出现“想卖卖不出”，流动性风险大于价格风险；中嘉博创控股股东 22.61% 持股中 6.30% 已质押，且因 500 万元借款被法院执行，存在司法处置不确定性与被动减持压力。</li>
+</ol></div></section>
+<section><h2>八、数据说明与免责声明</h2><div class="disclaim">
+数据来源：同花顺热榜（dq.10jqka.com.cn）、东方财富人气榜（emappdata.eastmoney.com）、淘股吧实时热搜（m.tgb.cn）、腾讯行情（qt.gtimg.cn）、上海证券报、中国证券报、证券时报、财联社、中新经纬、中国基金报、每日经济新闻等公开报道，所有行情为 2026 年 12 月 2 日收盘数据。
+<br><br>人气排名与交集统计仅为客观数据整理；个股拆解基于公开信息归纳，不保证绝对准确与完整；本报告<b>不构成任何投资建议</b>，不作为买卖依据。股市有风险，投资需谨慎，据此操作风险自担。
+</div></section>
+<footer>每日热门股日报 · 数据来自公开渠道，仅供参考，不构成投资建议</footer>
+</div></body></html>
