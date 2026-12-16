@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日热门股日报 · 2026-12-16</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#101828;--sub:#5b6478;--line:#e5e8ef;--bg:#f5f6fa;--accent:#2a5cff;--up:#d92d20;--dn:#079455;--warn:#b54708;--warnbg:#fffaeb}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.78;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px 64px}
+.hero{background:linear-gradient(135deg,#101828 0%,#1e3a8a 55%,#2a5cff 100%);color:#fff;padding:44px 20px 36px;margin-bottom:26px}
+.hero-in{max-width:1000px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+h1{font-size:30px;font-weight:700;letter-spacing:-.4px;margin:8px 0 6px}
+.sub{font-size:14px;opacity:.84}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:12px 14px}
+.kpi .k{font-size:12px;opacity:.72}.kpi .v{font-size:21px;font-weight:700;margin-top:2px}.kpi .d{font-size:11px;opacity:.66}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:20px}
+h2{font-size:19px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+h2:before{content:"";width:4px;height:19px;background:var(--accent);border-radius:2px}
+h3{font-size:15px;font-weight:700;margin:18px 0 8px}
+.lead{font-size:13px;color:var(--sub);margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:600;font-size:12px;color:var(--sub);padding:9px 10px;border-bottom:1px solid var(--line);background:#fafbfd;white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid #f1f3f7;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.nm{font-weight:600}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--sub)}
+.up{color:var(--up);font-weight:600}.dn{color:var(--dn);font-weight:600}.flat{color:var(--sub)}
+.star{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:4px;background:#fff4e5;color:#b54708;border:1px solid #fddcab;margin-left:4px}
+.summary{background:linear-gradient(135deg,#f6f9ff,#eef4ff);border:1px solid #d5e2f8;border-radius:14px;padding:20px 24px;margin-bottom:20px}
+.summary b{color:#1e3a8a}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{border:1px solid var(--line);border-radius:10px;padding:13px 15px;background:#fcfdff}
+.box .bt{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.04em;margin-bottom:6px}
+.rankcol{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rankcol ol{list-style:none;font-size:12.5px}
+.rankcol li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #eef1f6}
+.rankcol li:last-child{border-bottom:none}
+.rankcol .hit{color:#d92d20;font-weight:700}
+.stock{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px;background:#fff}
+.sh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.sname{font-size:17px;font-weight:700}
+.schg{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.stag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;background:#f1f4f9;color:var(--sub)}
+.srk{font-size:12px;color:var(--sub);margin-left:auto}
+.sstats{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:12px}
+.sstat{font-size:12px;color:var(--sub)}.sstat b{display:block;font-size:14.5px;color:var(--ink);font-variant-numeric:tabular-nums}
+.dim{display:grid;grid-template-columns:64px 1fr;gap:10px;font-size:13.5px;margin-bottom:8px}
+.dim .dk{font-size:12px;font-weight:700;color:#1e3a8a;background:#eef4ff;border-radius:5px;text-align:center;padding:2px 0;height:22px;line-height:18px}
+.dim .dv{color:#28303f}
+.riskline{background:var(--warnbg);border-left:3px solid #f79009;border-radius:0 6px 6px 0;padding:8px 12px;font-size:13px;color:#7a3d05;margin-top:4px}
+ul.plain{margin:6px 0 0 18px;font-size:13.5px}ul.plain li{margin-bottom:5px}
+.warnbox{background:#fffbf5;border:1px solid #fde3c4;border-radius:12px;padding:18px 22px}
+.warnbox li{margin-bottom:8px;font-size:13.5px}
+.disclaim{font-size:12.5px;color:var(--sub);background:#fafbfd;border:1px dashed var(--line);border-radius:10px;padding:14px 18px}
+footer{text-align:center;color:#94a3b8;font-size:12px;padding:8px 0 30px}
+.back{position:fixed;left:18px;bottom:22px;z-index:99;background:#1e3a8a;color:#fff;font-size:12.5px;
+padding:8px 15px;border-radius:18px;box-shadow:0 6px 20px rgba(30,58,138,.28);text-decoration:none}
+@media(max-width:720px){.grid2,.rankcol{grid-template-columns:1fr}h1{font-size:22px}.dim{grid-template-columns:1fr}.dim .dk{text-align:left;padding:0 6px}.back{left:10px;bottom:12px}}
+</style></head>
+
+
+
+<body>
+<a class="back" href="index.html?sharecode=CZ2W4MZ2LY">← 历史归档</a>
+<div class="hero"><div class="hero-in">
+<div class="kicker">DAILY HOT STOCK REPORT · THREE-BOARD INTERSECTION</div>
+<h1>每日热门股日报 · 2026-12-16</h1>
+<div class="sub">星期三 · 收盘后 · 同花顺 × 东方财富 × 淘股吧 三榜交叉 · 交集 9 只（三榜全上榜 5 只）</div>
+<div class="kpis">
+<div class="kpi"><div class="k">上证指数</div><div class="v">3,622.14</div><div class="d">-0.15% 收绿</div></div>
+<div class="kpi"><div class="k">两市成交</div><div class="v">1.40 万亿</div><div class="d">放量约 502 亿</div></div>
+<div class="kpi"><div class="k">市场宽度</div><div class="v">32 涨停</div><div class="d">25 跌停 / 炸板率 39.6%</div></div>
+<div class="kpi"><div class="k">交集股</div><div class="v">9 只</div><div class="d">5 只三榜全中 · 7 涨 2 跌</div></div>
+</div></div></div>
+<div class="wrap">
+<div class="summary">
+<b>一句话结论：指数横盘缩量、创业板独强，高位妖股继续退潮，资金全面转向低位机器人与半导体。</b>上证 <b>-0.15%</b> 报 3,622.14、深成 <b>+0.32%</b> 报 10,806.19、创业板 <b>+1.29%</b> 报 2,359.21、科创50 平收 1,343.79；两市成交约 <b>1.40 万亿元</b>（沪深 14,017 亿元），较上一交易日<b>放量约 502 亿元</b>；涨停约 <b>32 家</b>、跌停 25 家、<b>炸板率 39.62%</b>，上涨 1,513 家 / 下跌 3,944 家。<b>华为算力继续退潮</b>：常山北明二连跌停（主力净流出 42.42 亿元）、荣联科技/神州信息/华东重机跌停、华胜天成仅微涨 0.55%；<b>人气高标换人</b>：二六三在 19% 振幅后反包 <b>7 天 5 板</b>，首开股份 3 连板；<b>新主线</b>是人形机器人（GPT-6.3 Astra 机械臂操控 79→96 分）与半导体（电科芯片 2 连板），机器人概念 9 家涨停。三榜交集 9 只、<b>7 涨 2 跌</b>，仅二六三 1 只收盘涨停。
+</div>
+
+<section><h2>一、大盘背景</h2>
+<div class="lead">三大指数集体高开后震荡回落，创业板指盘中一度涨逾 2%、收盘仍涨 1.29%，深成指涨 0.32%，沪指微跌 0.15%、科创50 持平；指数看似平稳，个股却是<b>“超 3,900 家下跌 + 高位妖股集体跌停”</b>的分化格局——涨停 32 家、跌停 25 家、炸板率 39.62%，赚钱效应集中在低位机器人与半导体。</div>
+<table><thead><tr><th>指数</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">成交额</th><th>盘面特征</th></tr></thead><tbody>
+<tr><td class="nm">上证指数</td><td class="num">3,622.14</td><td class="num"><span class="dn">-0.15%</span></td><td class="num">6,620.3 亿</td><td>冲高回落收绿，高位股补跌拖累权重</td></tr>
+<tr><td class="nm">深证成指</td><td class="num">10,806.19</td><td class="num"><span class="up">+0.32%</span></td><td class="num">7,397.1 亿</td><td>盘中走强、午后收窄涨幅</td></tr>
+<tr><td class="nm">创业板指</td><td class="num">2,359.21</td><td class="num"><span class="up">+1.29%</span></td><td class="num">3,433.8 亿</td><td>盘中一度涨逾 2%，全场最强</td></tr>
+<tr><td class="nm">科创50</td><td class="num">1,343.79</td><td class="num"><span class="flat">-0.00%</span></td><td class="num">969.6 亿</td><td>平收，半导体设备与芯片产业链支撑</td></tr>
+</tbody></table>
+<div class="grid2" style="margin-top:16px">
+<div class="box"><div class="bt">市场宽度与量能</div><ul class="plain">
+<li>沪深两市成交约 <b>14,017 亿元</b>（沪 6,620.3 亿 + 深 7,397.1 亿），较上一交易日 <b>放量约 502 亿元</b></li>
+<li>全市场 <b>涨停 32 家、跌停 25 家</b>，<b>炸板率 39.62%、封板率约 60%</b>，上涨 1,513 家 / 下跌 3,944 家（股道榜口径，不含北交所）</li>
+<li>连板梯队：<b>首板 27、2 连板 4、3 连板 3、5 连板 1</b>；最高为大连热电 3 连板，二六三 7 天 5 板、航锦科技 4 天 3 板、首开股份 3 连板</li>
+<li>昨日涨停表现 <b>+0.56%</b>——打板资金小幅盈利，但高位股接力仍差</li></ul></div>
+<div class="box"><div class="bt">主线与走弱方向</div><ul class="plain">
+<li><b>人形机器人</b>（9 家涨停）：OpenAI 12-11 发布 GPT-6.3 Astra，第三方真实机械臂测试 96 分、较上代 +17 分；赛力斯 12-14 发布物理 AI 品牌 AIROB，12-17 将发布首款消费级四足机器人；首开股份 3 连板，兆威机电/广宇集团/铁流股份 2 连板，鸣志电器、雷赛智能、睿能科技、龙溪股份涨停</li>
+<li><b>半导体 / 芯片</b>：电科芯片 2 连板、矽电股份涨超 10%，上海贝岭、大港股份、中旗新材等涨停</li>
+<li><b>CPO 光通信</b>：青山纸业涨停、源杰科技涨超 10%，剑桥科技/中际旭创/天孚通信涨超 6%（摩根大通上调 2030 年数据中心光模块市场至 880 亿美元）</li>
+<li><b>锂电池 / 固态电池</b>：金圆股份、永杉锂业、华控赛格涨停；<b>天然气 / 地产链</b>受寒潮与政策催化</li>
+<li><b>走弱</b>：酒店旅游 <b>-3.26%</b>、家用电器 -2.39%、水产品 -2.70%、大消费与零售领跌——西安饮食、峨眉山A、国芳集团跌停，华为算力链继续调整</li></ul></div>
+</div>
+</section>
+
+<section><h2>二、三榜原榜与交集总览（9 只）</h2>
+<div class="lead">三榜各取前 10（同花顺热榜 / 东财人气榜 / 淘股吧实时热搜，淘股吧按页面顺序去重并剔除指数）；任两榜进入前 10 即计入交集，共 <b>9 只</b>，其中 <span class="star">⭐三榜</span> 表示三榜全部上榜（<b>5 只</b>）。排序：三榜全中优先，其次按三榜位次之和。</div>
+<div class="rankcol">
+<div class="rankbox"><div class="rb-t">同花顺热榜 TOP10</div><ol class="ranks">
+<li><span>⭐东方海洋</span><span class="up">+4.49%</span></li><li><span>⭐常山北明</span><span class="dn">-10.02%</span></li><li><span>⭐华胜天成</span><span class="up">+0.55%</span></li><li><span>九阳股份</span><span class="dn">-7.46%</span></li><li><span>⭐浙大网新</span><span class="up">+1.31%</span></li><li><span>五洲新春</span><span class="up">+4.90%</span></li><li><span>巨轮智能</span><span class="up">+1.76%</span></li><li><span>拓维信息</span><span class="up">+3.31%</span></li><li><span>西安饮食</span><span class="dn">-10.03%</span></li><li><span>⭐二六三</span><span class="up">+10.08%</span></li>
+</ol></div>
+<div class="rankbox"><div class="rb-t">东方财富人气榜 TOP10</div><ol class="ranks">
+<li><span>⭐常山北明 <span class="code">000158</span></span><span class="dn">-10.02%</span></li><li><span>⭐东方海洋 <span class="code">002086</span></span><span class="up">+4.49%</span></li><li><span>⭐二六三 <span class="code">002467</span></span><span class="up">+10.08%</span></li><li><span>巨轮智能 <span class="code">002031</span></span><span class="up">+1.76%</span></li><li><span>⭐华胜天成 <span class="code">600410</span></span><span class="up">+0.55%</span></li><li><span>上海贝岭 <span class="code">600171</span></span><span class="dn">-1.14%</span></li><li><span>中京电子 <span class="code">002579</span></span><span class="up">+5.96%</span></li><li><span>⭐浙大网新 <span class="code">600797</span></span><span class="up">+1.31%</span></li><li><span>拓维信息 <span class="code">002261</span></span><span class="up">+3.31%</span></li><li><span>中际旭创 <span class="code">300308</span></span><span class="up">+6.41%</span></li>
+</ol></div>
+<div class="rankbox"><div class="rb-t">淘股吧实时热搜 TOP10</div><ol class="ranks">
+<li><span>⭐常山北明</span><span class="dn">-10.02%</span></li><li><span>⭐华胜天成</span><span class="up">+0.55%</span></li><li><span>⭐东方海洋</span><span class="up">+4.49%</span></li><li><span>⭐浙大网新</span><span class="up">+1.31%</span></li><li><span>华东重机</span><span class="dn">-10.04%</span></li><li><span>⭐二六三</span><span class="up">+10.08%</span></li><li><span>神州信息</span><span class="dn">-8.89%</span></li><li><span>荣联科技</span><span class="dn">-9.97%</span></li><li><span>九阳股份</span><span class="dn">-7.46%</span></li><li><span>五洲新春</span><span class="up">+4.90%</span></li>
+</ol></div>
+</div>
+<table><thead><tr><th>#</th><th>名称 / 代码</th><th class="num">涨跌幅</th><th class="num">收盘</th><th class="num">换手</th><th class="num">成交额(亿)</th><th class="num">主力净额(亿)</th><th>三榜位次（同/东/淘）</th><th>概念</th></tr></thead><tbody>
+<tr><td class="num">1</td><td><span class="nm">常山北明</span> <span class="code">000158</span><span class=star>⭐三榜</span></td><td class="num"><span class="dn">-10.02%</span></td><td class="num">20.39</td><td class="num">19.95%</td><td class="num">64.9</td><td class="num"><span class="dn">-42.42</span></td><td class="num">2 / 1 / 1</td><td>华为昇腾 / 华为盘古</td></tr><tr><td class="num">2</td><td><span class="nm">东方海洋</span> <span class="code">002086</span><span class=star>⭐三榜</span></td><td class="num"><span class="up">+4.49%</span></td><td class="num">6.98</td><td class="num">43.21%</td><td class="num">47.3</td><td class="num"><span class="up">+1.85</span></td><td class="num">1 / 2 / 3</td><td>海洋养殖 / 预制菜 / 董事会换届</td></tr><tr><td class="num">3</td><td><span class="nm">二六三</span> <span class="code">002467</span><span class=star>⭐三榜</span></td><td class="num"><span class="up">+10.08%</span></td><td class="num">6.77</td><td class="num">36.12%</td><td class="num">30.3</td><td class="num"><span class="up">+7.61</span></td><td class="num">10 / 3 / 6</td><td>算力租赁 / 网络安全 / 海缆 / 7天5板</td></tr><tr><td class="num">4</td><td><span class="nm">华胜天成</span> <span class="code">600410</span><span class=star>⭐三榜</span></td><td class="num"><span class="up">+0.55%</span></td><td class="num">22.12</td><td class="num">27.57%</td><td class="num">66.3</td><td class="num"><span class="up">+0.83</span></td><td class="num">3 / 5 / 2</td><td>华为鲲鹏 / 网络安全 / IT服务</td></tr><tr><td class="num">5</td><td><span class="nm">浙大网新</span> <span class="code">600797</span><span class=star>⭐三榜</span></td><td class="num"><span class="up">+1.31%</span></td><td class="num">9.26</td><td class="num">35.74%</td><td class="num">32.2</td><td class="num"><span class="dn">-8.28</span></td><td class="num">5 / 8 / 4</td><td>华为昇腾 / 智算云 / DeepSeek</td></tr><tr><td class="num">6</td><td><span class="nm">九阳股份</span> <span class="code">002242</span></td><td class="num"><span class="dn">-7.46%</span></td><td class="num">32.00</td><td class="num">15.60%</td><td class="num">39.0</td><td class="num"><span class="dn">-0.67</span></td><td class="num">4 / — / 9</td><td>小家电 / 净水概念</td></tr><tr><td class="num">7</td><td><span class="nm">巨轮智能</span> <span class="code">002031</span></td><td class="num"><span class="up">+1.76%</span></td><td class="num">5.19</td><td class="num">17.42%</td><td class="num">20.5</td><td class="num"><span class="up">+3.90</span></td><td class="num">7 / 4 / —</td><td>人形机器人 / 减速器 / 轮胎模具</td></tr><tr><td class="num">8</td><td><span class="nm">拓维信息</span> <span class="code">002261</span></td><td class="num"><span class="up">+3.31%</span></td><td class="num">26.87</td><td class="num">16.64%</td><td class="num">50.7</td><td class="num"><span class="up">+1.81</span></td><td class="num">8 / 9 / —</td><td>华为昇腾 / 华为盘古 / 鸿蒙</td></tr><tr><td class="num">9</td><td><span class="nm">五洲新春</span> <span class="code">603667</span></td><td class="num"><span class="up">+4.90%</span></td><td class="num">64.60</td><td class="num">19.93%</td><td class="num">49.0</td><td class="num"><span class="up">+3.97</span></td><td class="num">6 / — / 10</td><td>人形机器人 / 丝杠轴承 / 洛轴持股</td></tr>
+</tbody></table>
+<div class="note">注：主力净额取新浪资金流口径（超大单+大单净额），与同花顺 DDE、腾讯口径存在差异，仅作方向参考。</div>
+</section>
+
+<section><h2>三、三榜全上榜逐股（5 只 · 每只四问）</h2>
+<div class="lead">三榜位次之和最小的 5 只：常山北明（4）、二六三（19）、华胜天成（10）、浙大网新（17）、东方海洋（6）。每只固定四问：为何被关注 / 基本面原因 / 消息面原因 / 风险；所有数字来自 2026 年三季报、公司公告、2026-12-16 收盘行情快照与公开报道。</div>
+<div class="stock">
+<div class="sh"><span class="sname">① 常山北明</span><span class="code">000158</span>
+<span class="schg dn">-10.02%</span><span class="stag">华为昇腾 / 华为盘古</span>
+<span class="srk">三榜位次 2/1/1 ⭐三榜</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>20.39 元</b></div><div class="sstat">换手率<b>19.95%</b></div>
+<div class="sstat">成交额<b>64.9 亿元</b></div><div class="sstat">主力净额<b><span class="dn">-42.42 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">东财人气榜第 1、淘股吧第 1、同花顺第 2，是华为算力链人气最集中的个股；12-15 已跌停，今日以跌停价 20.39 元开盘，盘中曾打开跌停但承接乏力，尾盘再度封死，<b>二连跌停</b>，20 个交易日仍累计上涨 <b>64.04%</b>。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>53.07 亿元（+3.57%）</b>，归母净利 <b>-1.55 亿元</b>（同比减亏 0.40%），EPS -0.0968 元，毛利率 11.81%，ROE -2.92%；中报显示系统集成及行业解决方案占营收 82.7%、毛利率仅 7.9%。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-05 公告：截至 12-04 收盘 24.19 元，滚动市盈率 <b>1,049.43 倍</b>，显著高于软件和信息技术服务业 57.60 倍平均水平，公司自认短期涨幅较大后可能快速下跌；② 12-15 龙虎榜买入 4.77 亿元、卖出 7.86 亿元，特大单净流出 8.36 亿元；③ 12-16 龙虎榜净卖出 <b>3.64 亿元</b>（买 4.24 亿、卖 7.87 亿）；④ 前三季度向华为采购昇腾服务器仅占采购总额 <b>2.30%</b>（来源：同花顺 12-16、财联社 12-16、经济观察网 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>PE(TTM) <b>956.97 倍</b>、市值 325.96 亿元对前三季 -1.55 亿元净利，估值与业绩严重背离；今日换手 19.95%、成交 <b>64.9 亿元</b>，主力资金净流出 <b>42.42 亿元</b>（新浪口径）；跌停板上巨量换手说明<b>杠杆盘与获利盘排队出逃</b>，短线仍无止跌信号。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">② 东方海洋</span><span class="code">002086</span>
+<span class="schg up">+4.49%</span><span class="stag">海洋养殖 / 预制菜 / 董事会换届</span>
+<span class="srk">三榜位次 1/2/3 ⭐三榜</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>6.98 元</b></div><div class="sstat">换手率<b>43.21%</b></div>
+<div class="sstat">成交额<b>47.3 亿元</b></div><div class="sstat">主力净额<b><span class="up">+1.85 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">同花顺热榜第 1、东财第 2、淘股吧第 3，因董事会换届控制权之争成为全场焦点；今日开盘 6.50 元，冲高 7.28 元（+8.98%）后回落，收 6.98 元涨 4.49%，日内振幅 <b>14.52%</b>、换手 <b>43.21%</b>。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>2.47 亿元（+0.37%）</b>，归母净利 <b>-0.68 亿元</b>（同比减亏 35.55%），毛利率仅 3.77%，EPS -0.03 元，ROE -5.45%；PE -118.68、PB <b>11.18 倍</b>、市值 136.73 亿元，海洋养殖与加工两大板块均亏损。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-15 公司召开 2026 年第二次临时股东会审议第九届董事会换届：14 名候选人竞逐 7 席仅 5 人当选，非独立董事与独立董事各空缺 1 名，<b>董事会控制权仍是悬案</b>；② 第一大股东金通东洋持股 18.26%（限售股 2027-02-07 解禁），公司无控股股东、无实际控制人；③ 12-08 至 12-10 三日涨幅偏离累计超 20%，触发异动；④ 12-16 龙虎榜净卖出 854.65 万元（来源：公司公告 12-15、每日经济新闻 12-16、腾讯财经 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>PB 11.18 倍对应亏损基本面，市值 136.73 亿元完全靠“换届 + 股权争夺”事件驱动；今日换手 43.21% 为全场最高，一天换掉近半流通盘；12-16 龙虎榜买 3.25 亿、卖 3.33 亿，净卖出 854.65 万元，<b>资金已开始分歧出货</b>；换届结果若再生变数，易引发踩踏。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">③ 二六三</span><span class="code">002467</span>
+<span class="schg up">+10.08%</span><span class="stag">算力租赁 / 网络安全 / 海缆</span>
+<span class="srk">三榜位次 10/3/6 ⭐三榜</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>6.77 元</b></div><div class="sstat">换手率<b>36.12%</b></div>
+<div class="sstat">成交额<b>30.3 亿元</b></div><div class="sstat">主力净额<b><span class="up">+7.61 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">今日低开 6.06 元后巨震，最低 5.58 元、最高封死涨停 6.77 元，振幅 <b>19.35%</b>，收于涨停 <b>+10.08%</b>，为交集股中<b>唯一收盘涨停</b>；此前 12-15 一字 6 天 5 板炸板，今日走出反包，达 <b>7 天 5 板</b>。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>6.90 亿元（+16.85%）</b>，归母净利 <b>-0.10 亿元（-113.59%，由盈转亏）</b>，毛利率 34.59%，EPS -0.0075 元，ROE -0.66%；PE -25.31、PB 5.96 倍、市值 93.79 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-11 异动公告：不存在应披露而未披露的重大事项；② 11-24 公告已完成向香港全资子公司出资 <b>2.91 亿元</b>开展海缆业务；③ 11-26 公告 2026 年限制性股票激励计划首次授予完成，向 22 名对象授予 <b>1,000 万股</b>、授予价 2.53 元/股；④ 财联社将公司归入算力租赁概念；⑤ 12-16 龙虎榜净买入 1.56 亿元，12-16 换手达 20% 上榜（来源：公司公告、财联社 12-16、证券时报 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>前三季由盈转亏 0.10 亿元，PE 为负，93.79 亿元市值对应 6.9 亿元营收；今日换手 36.12%，振幅 19.35%，盘中一度砸至 5.58 元（-9.3%），<b>巨震 20% 后封板，分歧极大</b>；龙虎榜营业部资金主导，题材兑现仍在早期。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">④ 华胜天成</span><span class="code">600410</span>
+<span class="schg up">+0.55%</span><span class="stag">华为鲲鹏 / 网络安全 / IT服务</span>
+<span class="srk">三榜位次 3/5/2 ⭐三榜</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>22.12 元</b></div><div class="sstat">换手率<b>27.57%</b></div>
+<div class="sstat">成交额<b>66.3 亿元</b></div><div class="sstat">主力净额<b><span class="up">+0.83 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">淘股吧第 2、同花顺第 3、东财第 5，是华为算力“中军”；12-15 曾大跌 6.30%，今日高开 21.88 元、最低 21.35 元，收 22.12 元仅涨 <b>0.55%</b>，成交 <b>66.3 亿元</b>。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>38.33 亿元（+20.83%）</b>，归母净利 <b>-2.59 亿元（-172.32%，由盈转亏）</b>，EPS -0.24 元，毛利率 11.09%，ROE -6.12%；PE -41.12、PB 6.00 倍、市值 242.54 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-16 公司发布股票交易异常波动公告：12-11、12-14、12-15 三日跌幅偏离累计超 20%；12-15 换手率 36.29%，远高于软件行业平均 3.84%；② 12-03 公告自曝向华为采购智算服务器不足 1,000 万元、供货不足 100 万元；③ 12-16 龙虎榜净卖出 2.54 亿元（买 6.49 亿、卖 9.03 亿）（来源：上交所公告 12-16、东方财富 12-16、同花顺 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>5 个交易日累计下跌 <b>22.41%</b>，高位破位后仅弱反弹；前三季亏 2.59 亿元，242 亿元市值缺乏利润锚；今日换手 27.57%、主力仅小幅净流入 0.83 亿元，<b>龙虎榜净卖出 2.54 亿元说明主力仍在撤离</b>；7 天涨幅回落，杠杆盘面临被动去化。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">⑤ 浙大网新</span><span class="code">600797</span>
+<span class="schg up">+1.31%</span><span class="stag">华为昇腾 / 智算云 / DeepSeek</span>
+<span class="srk">三榜位次 5/8/4 ⭐三榜</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>9.26 元</b></div><div class="sstat">换手率<b>35.74%</b></div>
+<div class="sstat">成交额<b>32.2 亿元</b></div><div class="sstat">主力净额<b><span class="dn">-8.28 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">淘股吧第 4、同花顺第 5、东财第 8，因盘中跌停开盘后大幅反包获关注；今日以跌停价 8.23 元开盘，最低触及跌停，随后放量拉升至最高 9.56 元（+4.6%），收 9.26 元涨 1.31%，振幅 <b>14.55%</b>、换手 <b>35.74%</b>。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>20.64 亿元（-13.62%）</b>，归母净利 <b>-0.59 亿元（-290.38%，由盈转亏）</b>，EPS -0.06 元，毛利率 20.03%，ROE -1.78%；PE -65.25、PB 2.95 倍、市值 95.15 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-15 晚发布风险提示公告：智算云服务 <b>2026 年前三季度收入同比 -6.71%</b>、占主营比例很小且持续亏损；② 第一大股东浙江网新集团累计质押 <b>4,445 万股</b>，占其所持股份 <b>79.73%</b>；③ 12-16 龙虎榜净买入 1.57 亿元（买 3.74 亿、卖 2.17 亿）；④ 12-16 早盘华为算力概念延续调整，浙大网新与常山北明、荣联科技连续 2 日跌停，盘中临时停牌（来源：财联社 12-16、新浪财经 12-16、中财网 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>今日“跌停开盘 → 反包”属情绪博弈，35.74% 换手显示筹码剧烈换手；公司自己承认智算云占比很小、持续亏损，“昇腾/DeepSeek”只是生态标签；归母净利 -290.38%，<b>基本面与股价背离</b>，大股东高质押是隐雷。</div>
+</div>
+</section>
+
+<section><h2>四、双榜交叉逐股（4 只 · 每只四问）</h2>
+<div class="lead">仅登两榜、但位次靠前或成交额居前的 4 只：九阳股份、巨轮智能、拓维信息、五洲新春。</div>
+<div class="stock">
+<div class="sh"><span class="sname">⑥ 九阳股份</span><span class="code">002242</span>
+<span class="schg dn">-7.46%</span><span class="stag">小家电 / 净水概念</span>
+<span class="srk">三榜位次 4/—/9</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>32.00 元</b></div><div class="sstat">换手率<b>15.60%</b></div>
+<div class="sstat">成交额<b>39.0 亿元</b></div><div class="sstat">主力净额<b><span class="dn">-0.67 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">同花顺第 4、淘股吧第 9，是前期“羊字辈”人气总龙头；今日开盘 33.01 元、冲高 35.05 元后一路下挫，最低 31.53 元，收 32.00 元跌 <b>7.46%</b>，振幅 10.18%，5 日 -6.05%。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>50.52 亿元（-9.55%）</b>，归母净利 <b>0.72 亿元（-41.75%）</b>，毛利率 24.54%，EPS 0.10 元，ROE 2.15%；PE(TTM) <b>369.67 倍</b>、PB 7.58 倍、市值 244.17 亿元，流通盘占比 99.8%。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 9-28 至 11-30 区间累计上涨 <b>393.82%</b>，11-30 盘中最高 46.37 元，此后 12 月起累计回调超 <b>25%</b>；② 12-15 换手 15.76%、成交 44.2 亿元、振幅 15.56%，龙虎榜营业部净买 6,877.67 万元；③ 半年报境外收入 3.07 亿元占 8.8%，毛利率仅 8.8%；④ 公司多次澄清与华为、JS 环球/SharkNinja 无合作或重组（来源：同花顺 12-16、证券之星 12-16、华夏时报 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>PE 369.67 倍对净利同比 -41.75%，是交集股中<b>业绩与股价背离最典型</b>的消费股；今日换手 15.60%、成交 39.0 亿元，主力资金近 10 日累计净流出 <b>13.94 亿元</b>；第四季度单季净利仅 21.6 万元（前三季 0.72 亿），估值泡沫仍在消化。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">⑦ 巨轮智能</span><span class="code">002031</span>
+<span class="schg up">+1.76%</span><span class="stag">人形机器人 / 减速器 / 轮胎模具</span>
+<span class="srk">三榜位次 7/4/—</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>5.19 元</b></div><div class="sstat">换手率<b>17.42%</b></div>
+<div class="sstat">成交额<b>20.5 亿元</b></div><div class="sstat">主力净额<b><span class="up">+3.90 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">东财第 4、同花顺第 7，是人形机器人概念中人气靠前的低位标的；今日高开 5.21 元、冲高 5.60 元（+9.8%）后回落，收 5.19 元涨 <b>1.76%</b>，振幅 8.24%、换手 17.42%。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>3.49 亿元（-41.49%）</b>，归母净利 <b>-1.25 亿元（-40.17%）</b>，毛利率仅 5.75%，EPS -0.057 元，ROE -6.54%；PE -42.57、PB 6.17 倍、市值 114.15 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 12-11 OpenAI 发布 GPT-6.3 Astra，第三方机械臂操控测试由 79 分升至 <b>96 分</b>（+17 分），为机器人主线核心催化；② 12-16 机器人概念 9 家涨停，首开股份 3 连板、兆威机电/广宇集团/铁流股份 2 连板；③ 12-15 龙虎榜净买入 <b>2.96 亿元</b>；④ 12-15 涨停后今日冲高回落（来源：财联社 12-16、证券时报 12-16、同花顺 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>前三季营收 -41.49%、归母 -1.25 亿元仍亏损，114 亿元市值对应 3.49 亿元营收，<b>估值脱离基本面</b>；今日冲高 5.60 元后回落至 5.19 元，涨停价 5.61 元触而未封；机器人零部件收入占比未披露，题材兑现尚早；主力净流入 3.90 亿元但日内高点追入者已浮亏约 7%。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">⑧ 拓维信息</span><span class="code">002261</span>
+<span class="schg up">+3.31%</span><span class="stag">华为昇腾 / 华为盘古 / 鸿蒙</span>
+<span class="srk">三榜位次 8/9/—</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>26.87 元</b></div><div class="sstat">换手率<b>16.64%</b></div>
+<div class="sstat">成交额<b>50.7 亿元</b></div><div class="sstat">主力净额<b><span class="up">+1.81 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">东财第 9、同花顺第 8，是华为算力链中逆势走强的标的；今日低开 26.01 元、最低 25.80 元，最高 27.61 元，收 26.87 元涨 <b>3.31%</b>，成交 <b>50.7 亿元</b>、换手 16.64%。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>24.22 亿元（+16.53%）</b>，归母净利 <b>0.99 亿元（-5.25%）</b>，毛利率 17.74%，EPS 0.0789 元，ROE 3.83%；PE(TTM) <b>582.11 倍</b>、PB 12.87 倍、市值 339.03 亿元。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 11-26 至 12-02 连续放量涨停，12-01、12-03 两次发布异常波动公告，12-11 因跌幅偏离 7% 再上龙虎榜；② 12-15 跌 6.44%、12-14 跌 3.51%，5 日累计下跌 <b>20.5%</b> 后今日反弹；③ 12-16 华为算力板块分化，常山北明跌停而拓维信息走强（来源：新浪财经 12-16、同花顺 12-16、财联社 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>PE 582 倍、PB 12.87 倍、339 亿元市值，前三季归母仅 0.99 亿元且同比 -5.25%，<b>估值与利润严重错配</b>；5 日仍跌 20.5%，今日反弹属超跌修复而非趋势反转；主力净流入 1.81 亿元但占比仅 3.6%，<b>大单资金高位分歧大</b>。</div>
+</div><div class="stock">
+<div class="sh"><span class="sname">⑨ 五洲新春</span><span class="code">603667</span>
+<span class="schg up">+4.90%</span><span class="stag">人形机器人 / 丝杠轴承 / 洛轴持股</span>
+<span class="srk">三榜位次 6/—/10</span></div>
+<div class="sstats">
+<div class="sstat">收盘价<b>64.60 元</b></div><div class="sstat">换手率<b>19.93%</b></div>
+<div class="sstat">成交额<b>49.0 亿元</b></div><div class="sstat">主力净额<b><span class="up">+3.97 亿元</span></b></div>
+</div>
+<div class="dim"><div class="dk">人气来源</div><div class="dv">同花顺第 6、淘股吧第 10，是机器人主线中成交最大的交集股；今日开盘 63.27 元、冲高 65.90 元（+7.0%）后回落，收 64.60 元涨 <b>4.90%</b>，成交 49.0 亿元、换手 19.93%。</div></div>
+<div class="dim"><div class="dk">基本面</div><div class="dv">2026 前三季营收 <b>22.50 亿元（-15.45%）</b>，归母净利 <b>9.83 亿元（+898.01%）</b>，中间大半来自所投洛轴股份（301699）公允价值浮盈；<b>扣非净利仅 0.70 亿元（-22.90%）</b>，毛利率 19.10%，EPS 2.62 元，ROE 24.56%。</div></div>
+<div class="dim"><div class="dk">消息面</div><div class="dv">① 2024 年 1 月以 2.31 亿元受让洛轴有限 8.497% 股权（4.53 元/股），洛轴股份 9-09 创业板上市、发行价 15.88 元，9 月底涨至 37.76 元，形成大额浮盈；② 12-11 OpenAI GPT-6.3 Astra 机械臂操控 79→96 分，高盛预计 2027 年全球人形机器人出货约 <b>20 万台</b>；③ 12-16 机器人概念 9 家涨停，板块热度 55.27 偏热上升（来源：财联社 12-16、同花顺 12-16、证券时报 12-16）。</div></div>
+<div class="riskline"><b>风险：</b>净利 9.83 亿元中绝大部分是<b>非经常性公允价值浮盈、不产生现金流</b>，扣非 -22.90% 才是主业真实写照；今日冲高 65.90 元后回落 2%，换手 19.93%；年初至今 -7.53%，20 日 +45.59% 涨幅已大；<b>机器人丝杠订单金额未披露</b>，题材兑现仍早。</div>
+</div>
+</section>
+
+<section><h2>五、综合判断</h2>
+<div class="box"><div class="bt">主线持续性</div>
+<p><b>人形机器人接棒华为算力，持续性取决于机器人链条能否扩散。</b>催化来自 12-11 OpenAI 发布 GPT-6.3 Astra（第三方机械臂操控 96 分、+17 分）、赛力斯 12-14 发布物理 AI 品牌 AIROB 并宣布 12-17 发布首款消费级四足机器人、11 月工业机器人产量同比 +17.2%、高盛预计 2027 年全球人形机器人出货约 20 万台；今日机器人概念 9 家涨停、首开股份 3 连板、兆威机电等 4 只 2 连板，梯队较完整。但两市成交 1.40 万亿元仍属存量博弈，机器人多数标的（五洲新春扣非 -22.90%、巨轮智能营收 -41.49%）尚无订单与收入兑现，<b>明日能否出 3 板以上晋级、成交能否延续放大是关键</b>。</p></div>
+<div class="box" style="margin-top:12px"><div class="bt">情绪周期</div>
+<p><b>退潮末期的结构性修复，而非新周期启动。</b>今日三条证据：① <b>高位妖股继续补跌</b>——常山北明二连跌停、荣联科技/神州信息/华东重机/西安饮食/峨眉山A 跌停，昨日 6 只连板股中仅首开股份晋级，<b>连板股晋级率约 16.67%</b>；② 但二六三 19% 振幅后反包 <b>7 天 5 板</b>、首开股份 3 连板、共创出 32 家涨停，最高板仍是 3 板；③ 上涨 1,513 家对下跌 3,944 家、炸板率 39.62%、昨日涨停表现 +0.56%——<b>赚钱效应集中在低位首板与机器人，接力资金仍在观望</b>。这种结构下，首板胜率高于连板，情绪修复需要 2—3 个交易日的缩量止跌确认。</p></div>
+<div class="box" style="margin-top:12px"><div class="bt">追高风险</div>
+<p><b>交集股整体处于“高位巨震”区，追高赔率极低。</b>9 只交集股今日换手率全部在 15.60%—43.21% 之间，其中 6 只超过 19%；常山北明跌停开盘、换手 19.95%，浙大网新跌停开盘后反包，二六三盘中振幅 19.35%，T+1 制度下追高者当日无法止损。叠加<b>大消费全线走弱</b>（旅游酒店 -3.26%）、欧美央行 12-17/18 议息、英伟达前期创新低压制风险偏好，<b>高波动环境里仓位管理优先于选股</b>。</p></div>
+<div class="box" style="margin-top:12px"><div class="bt">明日需跟踪的验证点</div>
+<p>① 成交额能否稳定在 1.4 万亿元以上；② 跌停家数能否从 25 家收敛到 15 家以内；③ 机器人板块 2 连板能否出 3 板以上晋级（首开股份、兆威机电、铁流股份、广宇集团）；④ 二六三 7 天 5 板能否继续封板，决定算力租赁方向情绪；⑤ 常山北明跌停开板后的承接，将决定华为算力链是“一日恐慌”还是“中期退潮”。</p></div>
+</section>
+
+<section><h2>六、风险提示</h2>
+<ol class="plain">
+<li><b>连板股与异动风险公告</b>：常山北明 12-05 公告自认短期涨幅较大后可能快速下跌，滚动 PE 1,049 倍；华胜天成 12-16 异动公告提示换手 36.29% 远高于行业 3.84%；浙大网新 12-15 风险提示智算云收入 -6.71%、大股东质押 79.73%；二六三 12-11 异动公告无未披露事项。<b>监管与公司自证风险正在集中释放。</b></li>
+<li><b>高位回调风险</b>：常山北明 20 日仍涨 64.04% 却二连跌停；九阳股份 12 月已跌超 25%；华胜天成 5 日跌 22.41%；拓维信息 5 日跌 20.50% 后仅反弹 3.31%；大唐/妖股群体（西安饮食、峨眉山A、荣联科技、神州信息）集体跌停。<b>前期涨幅越大，回撤越不讲道理。</b></li>
+<li><b>业绩与股价背离</b>：9 只交集股中 <b>5 只前三季亏损</b>（常山北明 -1.55 亿、华胜天成 -2.59 亿、浙大网新 -0.59 亿、东方海洋 -0.68 亿、二六三 -0.10 亿）；九阳股份 PE 370 倍而净利 -41.75%；拓维信息 PE 582 倍、净利仅 0.99 亿；五洲新春净利 9.83 亿元主要来自洛轴股份公允价值浮盈，扣非仅 0.70 亿元（-22.90%）。<b>“利润”与“估值”几乎没有一只对得上。</b></li>
+<li><b>题材兑现风险</b>：常山北明昇腾服务器采购仅占采购总额 2.30%；华胜天成向华为采购不足 1,000 万元、供货不足 100 万元；浙大网新智算云占比很小且持续亏损；巨轮智能机器人零部件收入占比未披露；五洲新春机器人丝杠订单金额未披露；东方海洋换届“14 选 7 只出 5 人”，控制权仍是悬案。</li>
+<li><b>杠杆与筹码风险</b>：东方海洋换手 43.21%、二六三 36.12%、浙大网新 35.74%、华胜天成 27.57%，筹码日内多次易手，隔日抛压不可测；常山北明跌停板上仍有 64.9 亿元成交，主力净流出 42.42 亿元，杠杆盘出逃压力大；巨轮智能股权质押比例约 10.76%（截至 12-11）。</li>
+<li><b>分化风险本身即是风险</b>：沪深成交 1.40 万亿元、较昨日放量 502 亿元，但上涨 1,513 家对下跌 3,944 家、炸板率 39.62%、跌停 25 家，增量资金并未入场；存量博弈下任何方向的上涨都以另一方向的下跌为代价，<b>仓位管理优先于选股</b>。</li>
+</ol>
+</section>
+
+<section><h2>七、数据说明与免责声明</h2>
+<div class="disclaim">
+<p><b>数据来源：</b>同花顺热榜（dq.10jqka.com.cn/fuyao/hot_list_data）、东方财富人气榜（emappdata.eastmoney.com/stockrank/getAllCurrentList）、淘股吧实时热搜（m.tgb.cn/quotes，iPhone UA，按页面顺序去重并剔除 index 代码）、腾讯行情（qt.gtimg.cn，2026-12-16 收盘快照，GBK 转 UTF-8）、股道榜涨停复盘（gudaobang.com/zt.php，数据日期 2026-12-16）、新浪行业与概念板块、上市公司 2026 年三季报与公告，以及财联社、证券时报、东方财富、新浪财经、同花顺财经、每日经济新闻、经济观察网等公开报道。</p>
+<p style="margin-top:8px"><b>口径说明：</b>① 涨幅取腾讯行情收盘价与昨收计算，与个别软件存在 0.01% 四舍五入差异；② 涨停 32 家 / 跌停 25 家 / 炸板率 39.62% 取股道榜复盘口径，财联社口径（不含 ST 与退市股）为 33 股涨停、连板 5 只、封板率 61%，存在统计差异；③ 主力净额取新浪资金流口径，与同花顺 DDE、腾讯口径可能相反，已在个股处标注分歧；④ 财务数据均为 2026 年三季报（未经审计）；⑤ 人气榜为动态排名，抓取时点为 2026-12-16 17:04—17:06，与盘中排名可能存在差异。</p>
+<p style="margin-top:8px"><b>免责声明：</b>本报告为公开信息整理与统计分析，人气排名、交集计算为客观数据加工，个股拆解基于公开资料归纳，不保证绝对准确与完整。文中所有个股、板块、估值讨论<b>均不构成任何投资建议，不作为买卖依据</b>。股市有风险，投资需谨慎，据此操作风险自担。</p>
+</div></section>
+<footer>每日热门股日报 · 2026-12-16 · 同花顺 × 东方财富 × 淘股吧 三榜交叉 · 自动生成</footer>
+</div></body></html>
